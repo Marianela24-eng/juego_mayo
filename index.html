@@ -793,7 +793,7 @@
                                 <Play size={32} /> COMENZAR
                             </button>
                             <div className="mt-6 text-gray-600">
-                                <p>⏱️ 2 minutos | ❤️ 3 vidas | 📦 9 instrumentos</p>
+                                <p>⏱️ 5 minutos | ❤️ 3 vidas | 📦 9 instrumentos</p>
                             </div>
                         </div>
                     </div>
@@ -815,7 +815,7 @@
                             <div className="bg-white p-8 rounded-b-3xl shadow-2xl">
                                 <div className="grid md:grid-cols-2 gap-6 mb-8">
                                     <div className="bg-gradient-to-br from-red-50 to-red-100 p-6 rounded-2xl text-center">
-                                        <h3 className="text-xl font-bold text-red-900 mb-4">📝 CALIFICACIÓN</h3>
+                                        <h3 className="text-xl font-bold text-red-900 mb-4"> CALIFICACIÓN</h3>
                                         <div className="text-6xl font-bold text-red-800 mb-2">{grade}/20</div>
                                         <p className="text-gray-700">
                                             {grade >= 18 ? '¡SOBRESALIENTE!' : grade >= 14 ? '¡MUY BIEN!' : ' Sigue practicando'}
@@ -823,12 +823,12 @@
                                     </div>
                                     
                                     <div className="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-2xl">
-                                        <h3 className="text-xl font-bold text-blue-900 mb-4">📊 ESTADÍSTICAS</h3>
+                                        <h3 className="text-xl font-bold text-blue-900 mb-4">ESTADÍSTICAS</h3>
                                         <div className="space-y-2 text-left">
                                             <p> Instrumentos: {placedInstruments.length}/9</p>
                                             <p> Nombres: {Object.keys(placedNames).length}/9</p>
                                             <p> Vidas restantes: {lives}</p>
-                                            <p> Tiempo usado: {120 - timeLeft}s</p>
+                                            <p> Tiempo usado: {300 - timeLeft}s</p>
                                             <p> Precisión: {placedInstruments.length + Object.keys(placedNames).length > 0 ? (((placedInstruments.length + Object.keys(placedNames).length) / 18) * 100).toFixed(0) : 0}%</p>
                                         </div>
                                     </div>
@@ -1366,7 +1366,7 @@
 
                                     <div>
                                         <h3 className="text-xl font-bold text-red-800 mb-2">⏱️ Tiempo</h3>
-                                        <p>Tienes 2 minutos para completar el juego.</p>
+                                        <p>Tienes 5 minutos para completar el juego.</p>
                                     </div>
                                 </div>
                                 
